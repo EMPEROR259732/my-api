@@ -1,0 +1,6 @@
+# Node .js 專案常見忽略項目
+node_modules/
+.env
+.DS_store
+dist/
+*.log
